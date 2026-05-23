@@ -340,7 +340,7 @@ class GeotaggingFragment : Fragment() {
     }
 
     private fun getMapBitmap(lat: Double, lon: Double): Bitmap? {
-        val apiKey = "AIzaSyA5NqZ_zosHRqzna1zTBFTeyhBsRE4EsaE"
+        val apiKey = BuildConfig.GOOGLE_MAPS_API_KEY
         if (apiKey.isBlank()) {
             Log.e(TAG, "Google Maps Static API Key is missing.")
             return null
