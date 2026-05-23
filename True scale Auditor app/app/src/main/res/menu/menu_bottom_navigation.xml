@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_calibration"
+        android:icon="@drawable/ic_bluetooth" 
+        android:title="Calibration" />
+
+    <item
+        android:id="@+id/navigation_geotagging"
+        android:icon="@android:drawable/ic_menu_camera" 
+        android:title="Geotagging" />
+</menu>

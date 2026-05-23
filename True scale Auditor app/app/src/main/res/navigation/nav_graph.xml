@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_calibration">
+
+    <fragment
+        android:id="@+id/navigation_calibration"
+        android:name="com.truescale.syncapp.CalibrationFragment"
+        android:label="Calibration"
+        tools:layout="@layout/fragment_calibration">
+        <action
+            android:id="@+id/action_calibration_to_map"
+            app:destination="@id/mapFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_geotagging"
+        android:name="com.truescale.syncapp.GeotaggingFragment"
+        android:label="Geotagging"
+        tools:layout="@layout/fragment_geotagging" />
+
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.truescale.syncapp.MapFragment"
+        android:label="Device Location"
+        tools:layout="@layout/fragment_map">
+        <argument
+            android:name="latitude"
+            app:argType="float" />
+        <argument
+            android:name="longitude"
+            app:argType="float" />
+    </fragment>
+</navigation>

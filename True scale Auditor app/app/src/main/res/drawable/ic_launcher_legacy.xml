@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Blue background circle -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M54,54m-54,0a54,54 0,1 1,108 0a54,54 0,1 1,-108 0"/>
+    
+    <!-- White sync icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30V18L42,30l12,12V30zM54,78V66c9.94,0 18,-8.06 18,-18 0,-3.03 -0.75,-5.91 -2.1,-8.4l4.38,-4.38C77.62,39.33 80,46.29 80,54c0,14.36 -11.64,26 -26,26zM54,42c-6.63,0 -12,5.37 -12,12 0,3.03 0.75,5.91 2.1,8.4l-4.38,4.38C36.38,62.67 34,55.71 34,48c0,-14.36 11.64,-26 26,-26v12z"/>
+</vector>

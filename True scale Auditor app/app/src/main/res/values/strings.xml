@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TRUESCALE</string>
+    
+    <!-- Login Screen -->
+    <string name="login_title">TRUESCALE</string>
+    <string name="auditor_login">Auditor Login</string>
+    <string name="login_subtitle">Weight Data Sync</string>
+    <string name="hint_user_id">User ID</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="error_empty_fields">Please enter User ID and Password</string>
+    <string name="error_login_failed">Login failed. Please check your credentials.</string>
+    <string name="error_network">Network error. Please check your connection.</string>
+    
+    <!-- Main Screen -->
+    <string name="main_title">TRUESCALE Sync</string>
+    <string name="btn_logout">Logout</string>
+    
+    <!-- Bluetooth -->
+    <string name="bluetooth_status">Bluetooth Connection</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_receiving">Receiving Data</string>
+    <string name="no_device_connected">No device connected</string>
+    <string name="btn_connect">Connect to ESP32</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="btn_start_receiving">Start Receiving Data</string>
+    <string name="btn_stop_receiving">Stop Receiving</string>
+    <string name="btn_upload_now">Upload to Database</string>
+    
+    <!-- Data Status -->
+    <string name="status_waiting_connection">Connect to ESP32 to receive weight data</string>
+    <string name="status_ready_to_receive">Ready to receive data from ESP32</string>
+    <string name="status_receiving_data">Receiving weight data…</string>
+    <string name="status_uploading">Uploading data…</string>
+    <string name="status_upload_success">Upload successful!</string>
+    <string name="status_no_data">No data to upload</string>
+    <string name="readings">Readings</string>
+    <string name="last_weight">Last Weight (kg)</string>
+    
+    <!-- Dialogs -->
+    <string name="dialog_logout_title">Logout</string>
+    <string name="dialog_logout_message">Are you sure you want to logout?</string>
+    <string name="dialog_yes">Yes</string>
+    <string name="dialog_no">No</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_select_device">Select ESP32 Device</string>
+    <string name="dialog_no_devices">No paired devices found. Please pair your ESP32 device in Bluetooth settings first.</string>
+    <string name="view_sync_history">View Sync History</string>
+    
+    <!-- Errors -->
+    <string name="error_bluetooth_not_supported">Bluetooth is not supported on this device</string>
+    <string name="error_bluetooth_disabled">Please enable Bluetooth</string>
+    <string name="error_bluetooth_permission">Bluetooth permission required</string>
+    <string name="error_connection_failed">Connection failed</string>
+    <string name="error_upload_failed">Upload failed</string>
+    <string name="error_session_expired">Session expired. Please login again.</string>
+</resources>
